@@ -1,0 +1,499 @@
+<html>
+<head>
+<title>TestNG:  HomePageTest</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>HomePageTest</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>74/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Aug 12 18:03:44 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>259 seconds (259947 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.PlaceOrderTest.verifyEmptyFirstName()'><b>verifyEmptyFirstName</b><br>Test class: tests.PlaceOrderTest</td>
+<td><div><pre>java.lang.AssertionError: First Name field is not marked as required. expected [true] but found [false]
+	at tests.PlaceOrderTest.verifyEmptyFirstName(PlaceOrderTest.java:118)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1606263073", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1606263073'><pre>java.lang.AssertionError: First Name field is not marked as required. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.PlaceOrderTest.verifyEmptyFirstName(PlaceOrderTest.java:118)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>tests.PlaceOrderTest@4c39bec8</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.LoginPageTest.verifyInvalidPassword()'><b>verifyInvalidPassword</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmptyRegistration()'><b>verifyEmptyRegistration</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CategoryTest.verifyKidsWearCategory()'><b>verifyKidsWearCategory</b><br>Test class: tests.CategoryTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CategoryTest@5b94b04d</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyAddToCartButtonsAvailable()'><b>verifyAddToCartButtonsAvailable</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddToCartTest@4009e306</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmailWithoutUsername()'><b>verifyEmailWithoutUsername</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyPasswordWithSpaces()'><b>verifyPasswordWithSpaces</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.CategoryTest.verifyAllProductsCategory()'><b>verifyAllProductsCategory</b><br>Test class: tests.CategoryTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CategoryTest@5b94b04d</td></tr>
+<tr>
+<td title='tests.ProductListTest.verifyProductCount()'><b>verifyProductCount</b><br>Test class: tests.ProductListTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductListTest@6f4a47c7</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyValidLogin()'><b>verifyValidLogin</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.CartTest.verifyProductAddedToCart()'><b>verifyProductAddedToCart</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.ProductRatingTest.verifyProductRating()'><b>verifyProductRating</b><br>Test class: tests.ProductRatingTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductRatingTest@7dc0f706</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyNameWithSpecialCharacters()'><b>verifyNameWithSpecialCharacters</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyNameField()'><b>verifyNameField</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyNameWithSpaces()'><b>verifyNameWithSpaces</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CartTest.verifyCheckoutButtonCanBeClicked()'><b>verifyCheckoutButtonCanBeClicked</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyPasswordWithSpaces()'><b>verifyPasswordWithSpaces</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmailWithSpaces()'><b>verifyEmailWithSpaces</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.ProductPriceTest.verifyFirstProductPrice()'><b>verifyFirstProductPrice</b><br>Test class: tests.ProductPriceTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductPriceTest@3d34d211</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyNameWithOnlySpaces()'><b>verifyNameWithOnlySpaces</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyAddToCartPageObjectCreated()'><b>verifyAddToCartPageObjectCreated</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddToCartTest@4009e306</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyMultipleAddToCartButtons()'><b>verifyMultipleAddToCartButtons</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddToCartTest@4009e306</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyConfirmPasswordField()'><b>verifyConfirmPasswordField</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyUppercaseEmail()'><b>verifyUppercaseEmail</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyRegisterButton()'><b>verifyRegisterButton</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyPasswordMismatch()'><b>verifyPasswordMismatch</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmptyName()'><b>verifyEmptyName</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CartTest.verifyCartURL()'><b>verifyCartURL</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmailWithoutAtSymbol()'><b>verifyEmailWithoutAtSymbol</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyLoginWithSpecialCharacterPassword()'><b>verifyLoginWithSpecialCharacterPassword</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmptyCredentials()'><b>verifyEmptyCredentials</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmptyPassword()'><b>verifyEmptyPassword</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmailField()'><b>verifyEmailField</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyPasswordField()'><b>verifyPasswordField</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CategoryTest.verifyMensWearCategory()'><b>verifyMensWearCategory</b><br>Test class: tests.CategoryTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CategoryTest@5b94b04d</td></tr>
+<tr>
+<td title='tests.CartTest.verifyCartPageContainsCartText()'><b>verifyCartPageContainsCartText</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyPasswordWithSpecialCharacters()'><b>verifyPasswordWithSpecialCharacters</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmailWithoutDomain()'><b>verifyEmailWithoutDomain</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CheckoutTest.verifyCheckoutWorkflow()'><b>verifyCheckoutWorkflow</b><br>Test class: tests.CheckoutTest</td>
+<td></td>
+<td>2</td>
+<td>tests.CheckoutTest@8c3b9d</td></tr>
+<tr>
+<td title='tests.CartTest.verifyCheckoutButtonDisplayed()'><b>verifyCheckoutButtonDisplayed</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyLoginPageOpens()'><b>verifyLoginPageOpens</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>2</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.ProductNameTest.verifyFirstProductName()'><b>verifyFirstProductName</b><br>Test class: tests.ProductNameTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductNameTest@ae13544</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmailWithSpaces()'><b>verifyEmailWithSpaces</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.CategoryTest.verifyWomensWearCategory()'><b>verifyWomensWearCategory</b><br>Test class: tests.CategoryTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CategoryTest@5b94b04d</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyLongInvalidPassword()'><b>verifyLongInvalidPassword</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyRegisterPage()'><b>verifyRegisterPage</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyRegistrationForm()'><b>verifyRegistrationForm</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyAddToCartButton()'><b>verifyAddToCartButton</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddToCartTest@4009e306</td></tr>
+<tr>
+<td title='tests.PlaceOrderTest.verifyPlaceOrderWorkflow()'><b>verifyPlaceOrderWorkflow</b><br>Test class: tests.PlaceOrderTest</td>
+<td></td>
+<td>1</td>
+<td>tests.PlaceOrderTest@4c39bec8</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyInvalidEmailFormat()'><b>verifyInvalidEmailFormat</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.HomePageTest.verifyLogo()'><b>verifyLogo</b><br>Test class: tests.HomePageTest</td>
+<td></td>
+<td>1</td>
+<td>tests.HomePageTest@62ddbd7e</td></tr>
+<tr>
+<td title='tests.HomePageTest.verifyTitle()'><b>verifyTitle</b><br>Test class: tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTest@62ddbd7e</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyShortPassword()'><b>verifyShortPassword</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.CartTest.verifyProductPresentInCart()'><b>verifyProductPresentInCart</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>1</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmptyPassword()'><b>verifyEmptyPassword</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyLoginWithUppercaseEmail()'><b>verifyLoginWithUppercaseEmail</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyValidRegistration()'><b>verifyValidRegistration</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CategoryTest.verifyTopRatedCategory()'><b>verifyTopRatedCategory</b><br>Test class: tests.CategoryTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CategoryTest@5b94b04d</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyInvalidEmail()'><b>verifyInvalidEmail</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyAddToCartButtonDisplayed()'><b>verifyAddToCartButtonDisplayed</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddToCartTest@4009e306</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyDuplicateEmail()'><b>verifyDuplicateEmail</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.CartTest.verifyCartContainsProduct()'><b>verifyCartContainsProduct</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmailWithoutUsername()'><b>verifyEmailWithoutUsername</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyStrongPassword()'><b>verifyStrongPassword</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyShortPassword()'><b>verifyShortPassword</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyInvalidName()'><b>verifyInvalidName</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmptyConfirmPassword()'><b>verifyEmptyConfirmPassword</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.ProductPageTest.verifyProductClick()'><b>verifyProductClick</b><br>Test class: tests.ProductPageTest</td>
+<td></td>
+<td>2</td>
+<td>tests.ProductPageTest@69453e37</td></tr>
+<tr>
+<td title='tests.CartTest.verifyCartPageOpens()'><b>verifyCartPageOpens</b><br>Test class: tests.CartTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CartTest@43c1b556</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyInvalidEmail()'><b>verifyInvalidEmail</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmailWithoutAtSymbol()'><b>verifyEmailWithoutAtSymbol</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.WishlistTest.verifyWishlistPage()'><b>verifyWishlistPage</b><br>Test class: tests.WishlistTest</td>
+<td></td>
+<td>0</td>
+<td>tests.WishlistTest@385e9564</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmailWithoutDomain()'><b>verifyEmailWithoutDomain</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+<tr>
+<td title='tests.RegistrationTest.verifyEmptyEmail()'><b>verifyEmptyEmail</b><br>Test class: tests.RegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>tests.RegistrationTest@22fcf7ab</td></tr>
+<tr>
+<td title='tests.LoginPageTest.verifyEmptyEmail()'><b>verifyEmptyEmail</b><br>Test class: tests.LoginPageTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginPageTest@587e5365</td></tr>
+</table><p>
+</body>
+</html>
